@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "portfolio": {
+    "portfolio_id": "SYN-PORT-001",
+    "portfolio_name": "Synthetic Diversified Portfolio"
+  },
+  "as_of_date": "2026-12-03",
+  "currency": "SAR",
+  "opening_cash": "0",
+  "instruments": [
+    {"symbol": "ACME", "name": "Synthetic Acme Equity", "asset_class": "EQUITY", "sector": "Industrials", "currency": "SAR"},
+    {"symbol": "GOVB", "name": "Synthetic Government Bond Fund", "asset_class": "FIXED_INCOME", "sector": "Government Bonds", "currency": "SAR"},
+    {"symbol": "TECH", "name": "Synthetic Technology ETF", "asset_class": "ETF", "sector": "Technology", "currency": "SAR"}
+  ],
+  "transactions": [
+    {"transaction_id": "T001", "date": "2026-01-02", "type": "DEPOSIT", "amount": "100000", "note": "Synthetic initial contribution"},
+    {"transaction_id": "T002", "date": "2026-01-05", "type": "BUY", "symbol": "ACME", "quantity": "100", "price": "200", "fees": "20"},
+    {"transaction_id": "T003", "date": "2026-02-01", "type": "BUY", "symbol": "GOVB", "quantity": "200", "price": "100", "fees": "10"},
+    {"transaction_id": "T004", "date": "2026-03-01", "type": "BUY", "symbol": "TECH", "quantity": "150", "price": "80", "fees": "15"},
+    {"transaction_id": "T005", "date": "2026-06-30", "type": "DIVIDEND", "symbol": "ACME", "amount": "500"},
+    {"transaction_id": "T006", "date": "2026-08-15", "type": "FEE", "amount": "25", "note": "Synthetic custody fee"}
+  ],
+  "market_prices": [
+    {"symbol": "ACME", "date": "2026-12-03", "price": "225"},
+    {"symbol": "GOVB", "date": "2026-12-03", "price": "102"},
+    {"symbol": "TECH", "date": "2026-12-03", "price": "90"}
+  ],
+  "performance": {
+    "start_date": "2026-01-01",
+    "beginning_market_value": "0"
+  },
+  "provenance": {
+    "prepared_by": "FinSight AI synthetic demonstration",
+    "assumption_notes": "All instruments, transactions and prices are synthetic examples. No market data or broker feed is used.",
+    "is_synthetic": true
+  }
+}

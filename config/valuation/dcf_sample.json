@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "valuation_id": "SYN-DCF-2027-DEMO",
+  "company": {
+    "company_id": "SYN-DCF-001",
+    "company_name": "Synthetic Example Company"
+  },
+  "valuation_date": "2026-12-03",
+  "currency": "SAR",
+  "monetary_scale": "millions",
+  "share_scale": "million_shares",
+  "diluted_shares": "120",
+  "equity_bridge": {
+    "cash_and_equivalents": "150",
+    "total_debt": "400",
+    "preferred_equity": "0",
+    "non_controlling_interest": "0",
+    "other_claims": "0"
+  },
+  "methodology": {
+    "forecast_cash_flow_basis": "FCFF",
+    "forecast_basis_description": "Synthetic, explicitly supplied annual free cash flow to the firm. These assumptions are illustrative and are not historical company data.",
+    "terminal_value_method": "GORDON_GROWTH",
+    "discounting_convention": "YEAR_END"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "bear",
+      "label": "Bear case",
+      "wacc": "0.12",
+      "terminal_growth_rate": "0.02",
+      "forecast": [
+        {"fiscal_year": 2027, "fcff": "80", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2028, "fcff": "82", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2029, "fcff": "84", "assumption_note": "Illustrative input only."}
+      ]
+    },
+    {
+      "scenario_id": "base",
+      "label": "Base case",
+      "wacc": "0.10",
+      "terminal_growth_rate": "0.03",
+      "forecast": [
+        {"fiscal_year": 2027, "fcff": "100", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2028, "fcff": "110", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2029, "fcff": "121", "assumption_note": "Illustrative input only."}
+      ]
+    },
+    {
+      "scenario_id": "bull",
+      "label": "Bull case",
+      "wacc": "0.09",
+      "terminal_growth_rate": "0.035",
+      "forecast": [
+        {"fiscal_year": 2027, "fcff": "115", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2028, "fcff": "132", "assumption_note": "Illustrative input only."},
+        {"fiscal_year": 2029, "fcff": "151", "assumption_note": "Illustrative input only."}
+      ]
+    }
+  ],
+  "sensitivity": {
+    "wacc_step": "0.005",
+    "terminal_growth_step": "0.005"
+  },
+  "provenance": {
+    "prepared_by": "FinSight AI synthetic demonstration",
+    "assumption_notes": "All company facts, FCFF forecasts, WACC, terminal growth and balance-sheet bridge inputs in this file are synthetic examples. Replace them only with reviewed, traceable inputs before interpreting a valuation.",
+    "historical_data_references": ["synthetic-demo-only"],
+    "is_synthetic": true
+  }
+}

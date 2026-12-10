@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "local_synthetic_validation_only",
+  "default_locale": "en-GB",
+  "supported_locales": ["en-GB", "ar"],
+  "source_policy": {
+    "synthetic_source_id": "synthetic-demo",
+    "allow_real_user_upload": false,
+    "allow_external_retrieval": false,
+    "require_source_registry_approval": true,
+    "required_synthetic_actions": [
+      "local_test_ingestion",
+      "local_archive",
+      "local_normalization"
+    ]
+  },
+  "document_types": {
+    "allowed_extensions": [".pdf", ".txt", ".md"],
+    "allow_ocr": false,
+    "allow_word": false,
+    "allow_excel": false
+  },
+  "limits": {
+    "max_file_bytes": 20971520,
+    "max_pages": 500,
+    "max_chunk_characters": 1600,
+    "chunk_overlap_characters": 160,
+    "max_retrieval_results": 8,
+    "rrf_constant": 60
+  },
+  "models": {
+    "embedding_provider": "ollama",
+    "embedding_model": "qwen3-embedding:0.6b",
+    "embedding_dimensions_observed": 1024,
+    "embedding_dimensions_approved": false,
+    "chat_provider": "ollama",
+    "chat_model": "qwen3:0.6b",
+    "runtime_execution_enabled": false,
+    "benchmark_required": true
+  },
+  "retrieval": {
+    "lexical_provider": "postgresql_full_text_search",
+    "vector_provider": "pgvector",
+    "fusion_method": "reciprocal_rank_fusion",
+    "reranking_enabled": false,
+    "vector_index_enabled": false
+  },
+  "security": {
+    "document_content_is_untrusted": true,
+    "strip_instruction_like_lines_from_model_context": true,
+    "require_citations_for_supported_answers": true,
+    "abstain_when_evidence_is_insufficient": true
+  },
+  "persistence": {
+    "local_raw_archive_enabled_for_approved_synthetic_tests": true,
+    "database_connection_enabled": false,
+    "database_migration_execution_enabled": false,
+    "database_writes_enabled": false
+  }
+}

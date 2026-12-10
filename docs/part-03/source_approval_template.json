@@ -1,0 +1,15 @@
+{
+  "source_id": "replace-with-lowercase-stable-id",
+  "display_name": "Source display name",
+  "source_type": "regulatory_public_data | user_upload | licensed_file | synthetic",
+  "rights_status": "pending",
+  "allowed_use": "Describe only uses that have been verified and approved.",
+  "attribution": "Required attribution text or source citation.",
+  "source_url": "Official source URL or documented local origin.",
+  "retrieval_method": "manual-upload | official-api | official-download | locally-generated-csv",
+  "license_or_terms": "Exact license/terms reference and review notes.",
+  "approved_by": "",
+  "approval_reference": "",
+  "notes": "Record limitations, date reviewed, and any restrictions.",
+  "permitted_actions": []
+}

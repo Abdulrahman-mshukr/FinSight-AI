@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "scope_status": "configured_default_user_selection_required",
+  "purpose": "Conservative MVP coverage policy for the Financial Data Engine; not a claim of full market or issuer coverage.",
+  "company_selection": {
+    "mode": "explicit_per_ingestion",
+    "allow_wildcards": false,
+    "allow_automatic_universe_expansion": false,
+    "selected_company_ids": [],
+    "selection_rule": "Every job must name one or more explicit issuer identifiers. No index constituent universe or complete-market coverage is assumed."
+  },
+  "markets": {
+    "US": {
+      "enabled_for_selection": true,
+      "universe": "SEC registrants selected by explicit 10-digit CIK",
+      "source_id": "sec-edgar-candidate",
+      "source_state": "pending_source_rights_and_connector_approval",
+      "supported_content": ["submissions", "us-gaap_xbrl_companyfacts"],
+      "not_supported": ["real_time_prices", "historical_market_prices", "broker_data"],
+      "coverage_claim": "Only returned facts for the explicitly requested CIK and available SEC taxonomies; never infer complete issuer or statement coverage."
+    },
+    "SA": {
+      "enabled_for_selection": true,
+      "universe": "Saudi listed issuers explicitly selected by the user and represented in user-supplied source files",
+      "source_id": "user-upload-pending",
+      "source_state": "pending_per_file_rights_and_source_approval",
+      "supported_content": ["user_supplied_financial_csv"],
+      "deferred_to_part_08": ["user_supplied_annual_reports", "user_supplied_quarterly_reports", "pdf_parsing_and_document_extraction"],
+      "not_supported": ["automated_market_feed", "real_time_prices", "redistribution_of_exchange_data"],
+      "coverage_claim": "Only issuers and periods represented by the submitted documents; no scraping and no automatic Exchange API access."
+    },
+    "OTHER": {
+      "enabled_for_selection": false,
+      "universe": "Outside the initial pilot; requires a separately approved source and scope record",
+      "source_state": "not_enabled",
+      "coverage_claim": "No coverage claim."
+    }
+  },
+  "period_coverage": {
+    "supported_period_types": ["annual", "quarterly", "monthly", "instant", "other"],
+    "default_financial_statement_periods": ["annual", "quarterly"],
+    "instant_facts": "Permitted for point-in-time metrics such as balance-sheet facts; no synthetic duration is inferred.",
+    "date_range_policy": "The selected source determines available history. Every query/import may set explicit start/end dates; no default start date or completeness guarantee is claimed.",
+    "missing_period_policy": "Record gaps as missing coverage. Never forward-fill, interpolate, or fabricate historical statements.",
+    "fiscal_calendar_policy": "Preserve source-reported fiscal year, fiscal period, period start and period end; do not assume a calendar-year fiscal year."
+  },
+  "statement_coverage": {
+    "supported_statement_types": ["income_statement", "balance_sheet", "cash_flow", "other"],
+    "concept_mapping_version": "us-gaap-starter-v1",
+    "missing_concepts": "Record as unavailable for the source/context; do not infer from similarly named custom concepts without review."
+  },
+  "price_data_policy": {
+    "enabled": false,
+    "reason": "No source with verified free storage, display, derived-data and commercial-use rights has been approved.",
+    "real_time_claims_allowed": false
+  },
+  "coverage_claims": {
+    "claim_full_market_coverage": false,
+    "claim_complete_company_financials": false,
+    "claim_real_time_prices": false,
+    "coverage_unit": "per source, per explicitly selected issuer, per filing/document, per concept and period"
+  }
+}

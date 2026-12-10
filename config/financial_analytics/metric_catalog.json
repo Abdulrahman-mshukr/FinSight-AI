@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "catalog_version": "financial-analytics-v1.0.0",
+  "amount_policy": {
+    "arithmetic_type": "Decimal",
+    "scale_application": "reported_value * 10^scale, exactly once at analysis boundary",
+    "currency_rule": "Never combine different currencies or units; separate reports are produced.",
+    "rounding": "No rounding is applied to stored or calculated Decimal results by the engine. Display formatting belongs to a later presentation layer."
+  },
+  "period_policy": {
+    "annual_comparison": "same fiscal period and fiscal year minus one; duration lengths may differ by at most 7 days",
+    "quarterly_comparison": "same fiscal quarter and fiscal year minus one; duration lengths may differ by at most 5 days",
+    "ytd_policy": "period_type=other (including YTD durations) is not substituted for discrete quarterly periods",
+    "sequential_quarter_growth": false,
+    "forward_fill_or_interpolation": false
+  },
+  "metrics": [
+    {
+      "name": "gross_profit",
+      "category": "profitability",
+      "unit": "currency_amount",
+      "formula": "reported gross_profit; otherwise revenue - cost_of_revenue when cost is a non-negative magnitude"
+    },
+    {
+      "name": "gross_margin",
+      "category": "profitability",
+      "unit": "ratio",
+      "formula": "gross_profit / revenue"
+    },
+    {
+      "name": "operating_margin",
+      "category": "profitability",
+      "unit": "ratio",
+      "formula": "operating_income / revenue"
+    },
+    {
+      "name": "net_margin",
+      "category": "profitability",
+      "unit": "ratio",
+      "formula": "net_income / revenue"
+    },
+    {
+      "name": "return_on_assets",
+      "category": "profitability",
+      "unit": "ratio",
+      "formula": "net_income / average_assets; requires exact opening and closing balance sheets"
+    },
+    {
+      "name": "return_on_equity",
+      "category": "profitability",
+      "unit": "ratio",
+      "formula": "net_income / average_stockholders_equity; requires exact opening and closing balance sheets"
+    },
+    {
+      "name": "current_ratio",
+      "category": "liquidity",
+      "unit": "ratio",
+      "formula": "current_assets / current_liabilities"
+    },
+    {
+      "name": "quick_ratio",
+      "category": "liquidity",
+      "unit": "ratio",
+      "formula": "(current_assets - inventory) / current_liabilities; inventory must be present"
+    },
+    {
+      "name": "cash_ratio",
+      "category": "liquidity",
+      "unit": "ratio",
+      "formula": "cash_and_equivalents / current_liabilities"
+    },
+    {
+      "name": "working_capital",
+      "category": "liquidity",
+      "unit": "currency_amount",
+      "formula": "current_assets - current_liabilities"
+    },
+    {
+      "name": "debt_ratio",
+      "category": "leverage",
+      "unit": "ratio",
+      "formula": "liabilities / assets"
+    },
+    {
+      "name": "debt_to_equity",
+      "category": "leverage",
+      "unit": "ratio",
+      "formula": "liabilities / stockholders_equity"
+    },
+    {
+      "name": "equity_ratio",
+      "category": "leverage",
+      "unit": "ratio",
+      "formula": "stockholders_equity / assets"
+    },
+    {
+      "name": "asset_turnover",
+      "category": "efficiency",
+      "unit": "ratio",
+      "formula": "revenue / average_assets; requires exact opening and closing balance sheets"
+    },
+    {
+      "name": "inventory_turnover",
+      "category": "efficiency",
+      "unit": "ratio",
+      "formula": "cost_of_revenue / average_inventory"
+    },
+    {
+      "name": "days_inventory_outstanding",
+      "category": "efficiency",
+      "unit": "days",
+      "formula": "days_in_period / inventory_turnover"
+    },
+    {
+      "name": "receivables_turnover",
+      "category": "efficiency",
+      "unit": "ratio",
+      "formula": "revenue / average_accounts_receivable"
+    },
+    {
+      "name": "days_sales_outstanding",
+      "category": "efficiency",
+      "unit": "days",
+      "formula": "days_in_period / receivables_turnover"
+    },
+    {
+      "name": "free_cash_flow",
+      "category": "cash_flow",
+      "unit": "currency_amount",
+      "formula": "operating_cash_flow - abs(capital_expenditure)"
+    },
+    {
+      "name": "net_cash_flow_from_three_activities",
+      "category": "cash_flow",
+      "unit": "currency_amount",
+      "formula": "operating_cash_flow + investing_cash_flow + financing_cash_flow"
+    },
+    {
+      "name": "operating_cash_flow_to_net_income",
+      "category": "cash_flow",
+      "unit": "ratio",
+      "formula": "operating_cash_flow / net_income"
+    },
+    {
+      "name": "revenue_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current revenue - prior-year same fiscal period revenue) / abs(prior-year same fiscal period revenue)"
+    },
+    {
+      "name": "gross_profit_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current gross profit - prior-year same fiscal period gross profit) / abs(prior-year same fiscal period gross profit)"
+    },
+    {
+      "name": "operating_income_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current operating income - prior-year same fiscal period operating income) / abs(prior-year same fiscal period operating income)"
+    },
+    {
+      "name": "net_income_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current net income - prior-year same fiscal period net income) / abs(prior-year same fiscal period net income)"
+    },
+    {
+      "name": "assets_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current assets - prior-year same fiscal period assets) / abs(prior-year same fiscal period assets)"
+    },
+    {
+      "name": "operating_cash_flow_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current operating cash flow - prior-year same fiscal period operating cash flow) / abs(prior-year same fiscal period operating cash flow)"
+    },
+    {
+      "name": "free_cash_flow_growth_yoy",
+      "category": "growth",
+      "unit": "ratio",
+      "formula": "(current free cash flow - prior-year same fiscal period free cash flow) / abs(prior-year same fiscal period free cash flow)"
+    }
+  ],
+  "decimal_policy": {
+    "base_value_precision_significant_digits": 50,
+    "ratio_precision_significant_digits": 34,
+    "rounding_mode": "ROUND_HALF_EVEN",
+    "display_rounding": "none",
+    "independent_of_ambient_decimal_context": true
+  }
+}

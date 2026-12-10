@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "execution": {
+    "mode": "deterministic_allowlisted_tools",
+    "sequential_tasks": true,
+    "max_tasks_per_run": 6,
+    "default_tool_timeout_seconds": 20,
+    "maximum_tool_timeout_seconds": 120,
+    "max_tool_input_bytes": 1000000,
+    "max_tool_output_bytes": 500000,
+    "persistent_checkpoints": false
+  },
+  "permissions": {
+    "read_only": true,
+    "compute": true,
+    "external_write": false,
+    "arbitrary_sql": false,
+    "shell": false,
+    "arbitrary_python": false,
+    "trading_actions": false,
+    "human_approval_for_future_side_effects": true
+  },
+  "agents": {
+    "financial_research": {"tool": "search_documents", "required_inputs": ["query"]},
+    "financial_analysis": {"tool": "analyze_financials", "required_inputs": ["records"]},
+    "valuation": {"tool": "calculate_dcf", "required_inputs": ["schema_version", "company", "scenarios"]},
+    "portfolio": {"tool": "analyze_portfolio", "required_inputs": ["portfolio_id", "instruments", "transactions"]},
+    "risk": {"tool": "calculate_risk_metrics", "required_inputs": ["series_id", "observations"]},
+    "forecasting": {"tool": "run_forecast", "required_inputs": ["returns", "horizon"]},
+    "reporting": {"tool": null, "required_inputs": []}
+  },
+  "routing": {
+    "planner": "deterministic_keyword_and_explicit_task_routing",
+    "llm_planning_enabled": false,
+    "unknown_intent": "needs_clarification"
+  },
+  "audit": {
+    "record_tool_name": true,
+    "record_agent_name": true,
+    "record_input_sha256": true,
+    "record_output_sha256": true,
+    "record_elapsed_ms": true,
+    "store_raw_prompts": false,
+    "store_hidden_chain_of_thought": false,
+    "store_secrets": false
+  }
+}

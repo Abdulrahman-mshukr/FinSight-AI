@@ -1,0 +1,85 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Test, coverage and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Local data, models and runtime artefacts
+data/
+models/
+model_weights/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.pkl
+*.pickle
+
+# Private/generated outputs and recovery material
+backups/
+exports/
+reports/private/
+quarantine/
+*.zip
+
+# Local Windows metadata
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Project maintenance scripts kept outside the source baseline
+FinSight_AI_Part01_*.ps1
+FinSight_AI_Part02_*Batch*.ps1
+
+# GitHub publication safety - local files and development tools
+node_modules/
+datasets/
+temp/
+reports/github-inventory/
+reports/github-security-reconciliation-*/
+installers/
+AItemppart03-corrections/
+tools/FinSight_UI_Polish_Bundle_*/
+tools/typescript-6.0.3/
+/FinSight_AI_*.ps1
+/fix-ui-dropdowns-*.ps1
+/part14-*.ps1
+/FinSightAI-GitHub-Preflight.ps1
+/Start_FinSight_AI_Local_Preview_*.ps1
+/FinSight AI Isolated.code-workspace
+/.vscode/settings.json

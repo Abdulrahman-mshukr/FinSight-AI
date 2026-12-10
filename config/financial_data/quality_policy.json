@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "numeric_contract": {
+    "database_type": "NUMERIC(28,8)",
+    "maximum_decimal_places": 8,
+    "maximum_absolute_value_exclusive": "100000000000000000000",
+    "currency_nullable": true,
+    "currency_shape": "^[A-Z]{3}$",
+    "note": "Currency shape validation is not a substitute for a maintained ISO currency catalogue. Original units and scales must remain available."
+  },
+  "outlier_review": {
+    "minimum_observations": 5,
+    "modified_z_score_threshold": "6.0",
+    "severity": "warning",
+    "automatic_removal": false
+  },
+  "period_coverage": {
+    "maximum_gap_days": {
+      "annual": 400,
+      "quarterly": 130,
+      "monthly": 45
+    },
+    "severity": "warning",
+    "forward_fill": false,
+    "interpolation": false
+  },
+  "balance_sheet": {
+    "equation": "assets = liabilities + stockholders_equity",
+    "default_tolerance_in_reported_base_units": "0",
+    "require_same_company_period_currency_and_unit": true,
+    "severity": "warning",
+    "automatic_adjustment": false
+  },
+  "reconciliation": {
+    "require_rows_seen_equals_accepted_plus_rejected": true,
+    "duplicate_natural_key_action": "quarantine_or_database_conflict_review",
+    "cross_currency_or_unit_aggregation": false
+  }
+}

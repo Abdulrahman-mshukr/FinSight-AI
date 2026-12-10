@@ -1,0 +1,5 @@
+{
+  "schema_version": "v1",
+  "models": [],
+  "notes": "Empty by design. Add local model descriptors only after licence, revision, capability and hardware review. Registry creation does not load model weights."
+}

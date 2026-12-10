@@ -1,0 +1,5 @@
+{
+  "schema_version": "v1",
+  "versions": [],
+  "notes": "Empty by design. Register immutable graph fingerprints after reviewing agent and tool-schema versions."
+}

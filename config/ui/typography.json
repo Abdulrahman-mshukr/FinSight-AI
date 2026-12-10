@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "fontPolicy": {
+    "downloadFonts": false,
+    "useSystemFontsOnlyUntilApproved": true,
+    "stacks": {
+      "latin": [
+        "Segoe UI",
+        "Arial",
+        "sans-serif"
+      ],
+      "arabic": [
+        "Tahoma",
+        "Segoe UI",
+        "Arial",
+        "sans-serif"
+      ]
+    }
+  },
+  "fontSizePx": {
+    "minimum": 14,
+    "caption": 14,
+    "table": 14,
+    "body": 16,
+    "bodyLarge": 18,
+    "heading3": 20,
+    "heading2": 24,
+    "heading1": 32
+  },
+  "lineHeight": {
+    "en-GB": 1.55,
+    "ar": 1.8
+  },
+  "fontWeight": {
+    "regular": 400,
+    "semibold": 600,
+    "bold": 700
+  },
+  "implementationNote": "Design tokens only. UI implementation is scheduled for Part 13; check local font availability before release."
+}

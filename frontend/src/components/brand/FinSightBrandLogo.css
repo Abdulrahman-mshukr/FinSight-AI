@@ -1,0 +1,30 @@
+.finsight-brand-logo {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 100%;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.finsight-brand-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.finsight-brand-logo--horizontal {
+  width: var(--finsight-brand-logo-width, 260px);
+}
+
+.finsight-brand-logo--stacked {
+  width: var(--finsight-brand-logo-width, 150px);
+}
+
+.finsight-brand-logo--dark,
+.finsight-brand-logo--light {
+  background: transparent;
+}

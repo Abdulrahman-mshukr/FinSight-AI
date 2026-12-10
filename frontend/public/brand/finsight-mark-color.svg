@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="200" height="200" viewBox="0 0 200 200"
+     role="img" aria-label="FinSight AI">
+  <title>FinSight AI</title>
+  <defs>
+  <linearGradient id="tealTop" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#D7FFFF"/>
+    <stop offset="42%" stop-color="#20B7C1"/>
+    <stop offset="100%" stop-color="#087080"/>
+  </linearGradient>
+
+  <linearGradient id="tealFront" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#147E8A"/>
+    <stop offset="100%" stop-color="#08364D"/>
+  </linearGradient>
+
+  <linearGradient id="tealSide" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#0D6174"/>
+    <stop offset="100%" stop-color="#092B43"/>
+  </linearGradient>
+
+  <linearGradient id="silverSide" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#F8FCFF"/>
+    <stop offset="45%" stop-color="#B8C9D8"/>
+    <stop offset="100%" stop-color="#637C91"/>
+  </linearGradient>
+
+  <linearGradient id="silverTop" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="60%" stop-color="#D6E2EB"/>
+    <stop offset="100%" stop-color="#8FA6B8"/>
+  </linearGradient>
+
+  <linearGradient id="goldFront" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#E9C77F"/>
+    <stop offset="100%" stop-color="#A77B35"/>
+  </linearGradient>
+
+  <linearGradient id="goldSide" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#F5DDA4"/>
+    <stop offset="100%" stop-color="#9B6D29"/>
+  </linearGradient>
+</defs>
+  <g transform="translate(10 0)">
+    <g stroke-linejoin="round">
+  <path d="M20 42 L48 26 L48 164 L20 180 Z"
+        fill="url(#silverSide)"/>
+
+  <path d="M48 26 L72 40 L72 180 L48 164 Z"
+        fill="url(#tealSide)"/>
+
+  <path d="M48 26 L133 26 L160 42 L72 42 Z"
+        fill="url(#tealTop)"/>
+
+  <path d="M72 42 L160 42 L160 64 L72 64 Z"
+        fill="url(#tealFront)"/>
+
+  <path d="M133 26 L160 42 L160 64 L133 48 Z"
+        fill="url(#silverSide)"/>
+
+  <path d="M48 78 L111 78 L138 94 L72 94 Z"
+        fill="url(#silverTop)"/>
+
+  <path d="M72 94 L138 94 L138 116 L72 116 Z"
+        fill="url(#goldFront)"/>
+
+  <path d="M111 78 L138 94 L138 116 L111 100 Z"
+        fill="url(#goldSide)"/>
+</g>
+  </g>
+</svg>

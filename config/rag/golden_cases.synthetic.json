@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "dataset_id": "part08-synthetic-golden-v1",
+  "is_synthetic": true,
+  "purpose": "local retrieval evaluation fixtures only",
+  "cases": [
+    {"case_id": "RAG-SYN-001", "query": "revenue FY2025", "expected_chunk_ids": ["fixture-revenue-fy2025"]},
+    {"case_id": "RAG-SYN-002", "query": "cash and equivalents", "expected_chunk_ids": ["fixture-cash-balance"]}
+  ]
+}

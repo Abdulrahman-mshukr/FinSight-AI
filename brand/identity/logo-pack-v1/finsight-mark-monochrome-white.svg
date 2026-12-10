@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="200" height="200" viewBox="0 0 200 200"
+     role="img" aria-label="FinSight AI white monochrome mark">
+  <title>FinSight AI - Monochrome White Mark</title>
+  <g transform="translate(10 0)">
+    <g stroke-linejoin="round">
+  <path d="M20 42 L48 26 L48 164 L20 180 Z" fill="#FFFFFF"/>
+  <path d="M48 26 L72 40 L72 180 L48 164 Z" fill="#FFFFFF"/>
+  <path d="M48 26 L133 26 L160 42 L72 42 Z" fill="#FFFFFF"/>
+  <path d="M72 42 L160 42 L160 64 L72 64 Z" fill="#FFFFFF"/>
+  <path d="M133 26 L160 42 L160 64 L133 48 Z" fill="#FFFFFF"/>
+  <path d="M48 78 L111 78 L138 94 L72 94 Z" fill="#FFFFFF"/>
+  <path d="M72 94 L138 94 L138 116 L72 116 Z" fill="#FFFFFF"/>
+  <path d="M111 78 L138 94 L138 116 L111 100 Z" fill="#FFFFFF"/>
+</g>
+  </g>
+</svg>

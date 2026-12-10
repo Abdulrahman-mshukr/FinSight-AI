@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinSight AI | Brand Identity Preview</title>
+<style>
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #F7F9FC;
+  color: #10243A;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 36px; }
+header { margin: 0 auto 28px; max-width: 1180px; }
+h1 { margin: 0; font-size: 30px; letter-spacing: -1px; }
+header p { color: #64748B; letter-spacing: 2px; font-size: 12px; }
+main { max-width: 1180px; margin: auto; }
+.panel {
+  border-radius: 20px;
+  padding: 30px;
+  margin: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 210px;
+}
+.dark { background: #10243A; }
+.light { background: #FFFFFF; border: 1px solid #DCE4EB; }
+.panel img { display: block; width: min(100%, 940px); height: auto; }
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.stack-grid .panel { min-height: 420px; }
+.stack-grid img { max-height: 360px; width: auto; max-width: 100%; }
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+  padding: 26px 0;
+}
+.icon {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+h2 { font-size: 15px; letter-spacing: 1px; margin: 26px 0 8px; }
+.note { color: #64748B; font-size: 13px; }
+@media (max-width: 700px) {
+  body { padding: 16px; }
+  .stack-grid { grid-template-columns: 1fr; }
+  .panel { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>FinSight AI</h1>
+  <p>BRAND IDENTITY / DATA ARCHITECTURE / V1</p>
+</header>
+<main>
+  <h2>HORIZONTAL LOGO — DARK SURFACE</h2>
+  <section class="panel dark">
+    <img src="finsight-logo-horizontal-dark.svg" alt="FinSight AI dark logo">
+  </section>
+
+  <h2>HORIZONTAL LOGO — LIGHT SURFACE</h2>
+  <section class="panel light">
+    <img src="finsight-logo-horizontal-light.svg" alt="FinSight AI light logo">
+  </section>
+
+  <h2>STACKED LOGO VARIATIONS</h2>
+  <div class="stack-grid">
+    <section class="panel dark">
+      <img src="finsight-logo-stacked-dark.svg" alt="FinSight AI stacked dark logo">
+    </section>
+    <section class="panel light">
+      <img src="finsight-logo-stacked-light.svg" alt="FinSight AI stacked light logo">
+    </section>
+  </div>
+
+  <h2>APP ICON AND STANDALONE MARK</h2>
+  <section class="icons">
+    <img class="icon" src="finsight-mark-app-icon.svg" alt="App icon">
+    <img class="icon" src="finsight-mark-color.svg" alt="Colour mark">
+  </section>
+
+  <h2>MONOCHROME APPLICATIONS</h2>
+  <section class="panel light">
+    <img src="finsight-logo-horizontal-monochrome-dark.svg" alt="Dark monochrome logo">
+  </section>
+  <section class="panel dark">
+    <img src="finsight-logo-horizontal-monochrome-white.svg" alt="White monochrome logo">
+  </section>
+
+  <p class="note">FinSight AI — Financial Intelligence. Vector identity draft V1.</p>
+</main>
+</body>
+</html>

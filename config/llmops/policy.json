@@ -1,0 +1,12 @@
+{
+  "local_only": true,
+  "allowed_provider_ids": ["local_ollama_chat", "local_ollama_embedding"],
+  "allow_remote_endpoints": false,
+  "require_human_release_approval": true,
+  "require_passing_evaluation": true,
+  "require_security_review": true,
+  "allow_raw_prompt_logging": false,
+  "allow_hidden_reasoning_logging": false,
+  "max_trace_tag_depth": 8,
+  "artifact_root": "artifacts/llmops"
+}

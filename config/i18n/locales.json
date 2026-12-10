@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultLocale": "en-GB",
+  "fallbackLocale": "en-GB",
+  "supportedLocales": [
+    "en-GB",
+    "ar"
+  ],
+  "locales": {
+    "en-GB": {
+      "languageTag": "en-GB",
+      "formattingLocale": "en-GB-u-ca-gregory-nu-latn",
+      "languageName": "English (United Kingdom)",
+      "writingStandard": "British English",
+      "direction": "ltr",
+      "numberingSystem": "latn",
+      "digits": "0123456789",
+      "numericContentDirection": "ltr",
+      "numericIsolation": "bdi",
+      "calendar": "gregory",
+      "datePresentation": "locale-aware",
+      "machineDateFormat": "ISO-8601",
+      "currencyCodeStandard": "ISO-4217",
+      "implicitCurrencyConversion": false
+    },
+    "ar": {
+      "languageTag": "ar",
+      "formattingLocale": "ar-SA-u-ca-gregory-nu-arab",
+      "languageName": "العربية",
+      "writingStandard": "العربية الفصحى",
+      "direction": "rtl",
+      "numberingSystem": "arab",
+      "digits": "٠١٢٣٤٥٦٧٨٩",
+      "numericContentDirection": "ltr",
+      "numericIsolation": "bdi",
+      "calendar": "gregory",
+      "datePresentation": "locale-aware",
+      "machineDateFormat": "ISO-8601",
+      "currencyCodeStandard": "ISO-4217",
+      "implicitCurrencyConversion": false
+    }
+  },
+  "financialDataRules": {
+    "apiPayloadLocaleNeutral": true,
+    "financialAmountsUseExactDecimalRepresentation": true,
+    "currencyConversionMustBeExplicit": true,
+    "identifiersRemainUntranslated": true,
+    "rtlNumericRunsAreIsolated": true
+  }
+}

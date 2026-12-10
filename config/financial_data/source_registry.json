@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "synthetic-demo",
+      "display_name": "Synthetic demonstration dataset",
+      "source_type": "synthetic",
+      "rights_status": "approved",
+      "allowed_use": "internal_testing_only",
+      "attribution": "Synthetic records generated locally for FinSight AI validation; no external source is used.",
+      "source_url": "not-applicable://generated-locally",
+      "retrieval_method": "locally-generated-csv",
+      "license_or_terms": "Synthetic test data; not a third-party dataset.",
+      "approved_by": "project-owner",
+      "approval_reference": "PART03-SYNTHETIC-TEST-ONLY",
+      "notes": "Not representative of real issuers, transactions, financial statements, or market prices.",
+      "permitted_actions": [
+        "local_test_ingestion",
+        "local_archive",
+        "local_normalization"
+      ]
+    },
+    {
+      "source_id": "user-upload-pending",
+      "display_name": "User-provided financial file",
+      "source_type": "user_upload",
+      "rights_status": "pending",
+      "allowed_use": "pending_review",
+      "attribution": "To be supplied by the user after rights review.",
+      "source_url": "not-yet-provided://pending",
+      "retrieval_method": "manual-upload",
+      "license_or_terms": "Pending explicit rights and permitted-use review.",
+      "approved_by": "",
+      "approval_reference": "",
+      "notes": "A local CSV upload connector is implemented. It remains blocked until this specific source file is documented and the owner approves local_user_upload, local_archive, and local_normalization. No legal rights are inferred from possession of a file.",
+      "permitted_actions": []
+    },
+    {
+      "source_id": "sec-edgar-candidate",
+      "display_name": "SEC EDGAR candidate source",
+      "source_type": "regulatory_public_data",
+      "rights_status": "pending",
+      "allowed_use": "pending_review",
+      "attribution": "SEC EDGAR; source-specific terms and fair-access requirements must be reviewed.",
+      "source_url": "https://www.sec.gov/edgar",
+      "retrieval_method": "SEC data.sec.gov JSON APIs; connector implemented but disabled pending explicit source approval",
+      "license_or_terms": "Pending source-rights, attribution, fair-access, and implementation review.",
+      "approved_by": "",
+      "approval_reference": "",
+      "notes": "SEC submissions and XBRL companyfacts read-only connector code is implemented with User-Agent, conservative rate limiting, timeout and retry policy. Source remains pending; no external API request may occur until external_api_retrieval, local_archive, and local_normalization are explicitly approved.",
+      "permitted_actions": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "v1",
+  "allowed_artifact_types": ["model", "prompt", "agent_graph"],
+  "required_gates": ["validated", "evaluated", "security_reviewed", "human_approved"],
+  "automatic_activation": false,
+  "rollback_requires_human_approval": true,
+  "release_events_append_only": true
+}

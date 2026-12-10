@@ -1,0 +1,295 @@
+{
+  "schema_version": "v1",
+  "template_root": "prompts/llmops",
+  "agents": [
+    "orchestrator",
+    "financial_research",
+    "financial_analysis",
+    "valuation",
+    "portfolio",
+    "risk",
+    "forecasting",
+    "reporting"
+  ],
+  "locales": [
+    "en-GB",
+    "ar-SA"
+  ],
+  "initial_version": "v1",
+  "activation": "not_approved_by_default",
+  "change_control": "new prompt versions are immutable; existing prompt files must not be overwritten",
+  "prompts": [
+    {
+      "prompt_id": "orchestrator.en-GB",
+      "version": "v1",
+      "agent_name": "orchestrator",
+      "locale": "en-GB",
+      "purpose": "Reviewed orchestrator starter template",
+      "template_relative_path": "en-GB/orchestrator.v1.md",
+      "content_sha256": "B861E1E50E1F027565B49D4C439C969B639EE9AB6C59DFDB1C9FC38722FF19E6",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "orchestrator.ar-SA",
+      "version": "v1",
+      "agent_name": "orchestrator",
+      "locale": "ar-SA",
+      "purpose": "Reviewed orchestrator starter template",
+      "template_relative_path": "ar-SA/orchestrator.v1.md",
+      "content_sha256": "D1606E107B89B96180635D3F9F34D63D83545537B0B04E5D2D30E209C6F609C1",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "financial_research.en-GB",
+      "version": "v1",
+      "agent_name": "financial_research",
+      "locale": "en-GB",
+      "purpose": "Reviewed financial research starter template",
+      "template_relative_path": "en-GB/financial_research.v1.md",
+      "content_sha256": "9AA9994DDA584135D72837FBE530E86B8F3F660BC038D2C14A2AC019F51EE2EF",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "financial_research.ar-SA",
+      "version": "v1",
+      "agent_name": "financial_research",
+      "locale": "ar-SA",
+      "purpose": "Reviewed financial research starter template",
+      "template_relative_path": "ar-SA/financial_research.v1.md",
+      "content_sha256": "15009A7D0A828329D47626312A29582CCC4DF508B0AD5E9D183117ABD1508958",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "financial_analysis.en-GB",
+      "version": "v1",
+      "agent_name": "financial_analysis",
+      "locale": "en-GB",
+      "purpose": "Reviewed financial analysis starter template",
+      "template_relative_path": "en-GB/financial_analysis.v1.md",
+      "content_sha256": "1E033B01646D51D1C11B2FFC2ED0E2F7170278B8C454D063844196FFEA8F0B5F",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "financial_analysis.ar-SA",
+      "version": "v1",
+      "agent_name": "financial_analysis",
+      "locale": "ar-SA",
+      "purpose": "Reviewed financial analysis starter template",
+      "template_relative_path": "ar-SA/financial_analysis.v1.md",
+      "content_sha256": "6AC52C7458B6BFB4AC12BDCF4EA7A796198F8FC76774C3C2AF130307712AFF16",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "valuation.en-GB",
+      "version": "v1",
+      "agent_name": "valuation",
+      "locale": "en-GB",
+      "purpose": "Reviewed valuation starter template",
+      "template_relative_path": "en-GB/valuation.v1.md",
+      "content_sha256": "7CCD8A81B3C45B640E8FAE852A7D294D92FC503F3C6491868CC2A1D22144BDF4",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "valuation.ar-SA",
+      "version": "v1",
+      "agent_name": "valuation",
+      "locale": "ar-SA",
+      "purpose": "Reviewed valuation starter template",
+      "template_relative_path": "ar-SA/valuation.v1.md",
+      "content_sha256": "F7309B505C9BB6C66BCCA832FCB26A1BAF7B19C30A6EFA550D8F1963B9E4ED17",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "portfolio.en-GB",
+      "version": "v1",
+      "agent_name": "portfolio",
+      "locale": "en-GB",
+      "purpose": "Reviewed portfolio starter template",
+      "template_relative_path": "en-GB/portfolio.v1.md",
+      "content_sha256": "77D4FD846152EA68C99ACB768AB7473930810B22DFFFAF467FEFD81A95A0F905",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "portfolio.ar-SA",
+      "version": "v1",
+      "agent_name": "portfolio",
+      "locale": "ar-SA",
+      "purpose": "Reviewed portfolio starter template",
+      "template_relative_path": "ar-SA/portfolio.v1.md",
+      "content_sha256": "3795099DCF08E89D20878E61B0431A2AB5B1A8CCDD978500DA35B1442D2D93F4",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "risk.en-GB",
+      "version": "v1",
+      "agent_name": "risk",
+      "locale": "en-GB",
+      "purpose": "Reviewed risk starter template",
+      "template_relative_path": "en-GB/risk.v1.md",
+      "content_sha256": "644F96719F8622C37AE746873527CCA136B18BD310763787C9F782A8DF1D3DB8",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "risk.ar-SA",
+      "version": "v1",
+      "agent_name": "risk",
+      "locale": "ar-SA",
+      "purpose": "Reviewed risk starter template",
+      "template_relative_path": "ar-SA/risk.v1.md",
+      "content_sha256": "CE4DFE08EC1C39CE7DAEF829B7C8512CE83B383A6C34A941BF167A2A48F3BCF8",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "forecasting.en-GB",
+      "version": "v1",
+      "agent_name": "forecasting",
+      "locale": "en-GB",
+      "purpose": "Reviewed forecasting starter template",
+      "template_relative_path": "en-GB/forecasting.v1.md",
+      "content_sha256": "0C25FD4D992E4E3951208DC797DD9A6672B7784625EE10389D77B161B6F09819",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "forecasting.ar-SA",
+      "version": "v1",
+      "agent_name": "forecasting",
+      "locale": "ar-SA",
+      "purpose": "Reviewed forecasting starter template",
+      "template_relative_path": "ar-SA/forecasting.v1.md",
+      "content_sha256": "9451EA440EE93F8C0AA8B3C36BE981D3A596F873D85EEEA0FAAA43B68E84C4EB",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "reporting.en-GB",
+      "version": "v1",
+      "agent_name": "reporting",
+      "locale": "en-GB",
+      "purpose": "Reviewed reporting starter template",
+      "template_relative_path": "en-GB/reporting.v1.md",
+      "content_sha256": "50CBCCB421E2CFB9BBB6C0B81DDAB01FB943CF6959386E81D48613D3A1567D2D",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    },
+    {
+      "prompt_id": "reporting.ar-SA",
+      "version": "v1",
+      "agent_name": "reporting",
+      "locale": "ar-SA",
+      "purpose": "Reviewed reporting starter template",
+      "template_relative_path": "ar-SA/reporting.v1.md",
+      "content_sha256": "42B5C7404781FDD0DE4615DA40E11175A6D2CCD715136259EE808D0336DD3A9C",
+      "input_schema_version": "v1",
+      "output_schema_version": "v1",
+      "safety_constraints": [
+        "verified_context_only",
+        "no_tool_permission_bypass",
+        "no_raw_reasoning_logging"
+      ],
+      "change_note": "Initial reviewed starter template; not enabled by default."
+    }
+  ]
+}

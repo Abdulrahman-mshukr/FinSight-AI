@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "mapping_version": "us-gaap-starter-v1",
+  "scope": "Standard US-GAAP concepts only. Custom issuer extensions are preserved as source evidence but not mapped automatically.",
+  "metrics": {
+    "revenue": {"statement": "income_statement", "concepts_priority": ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "SalesRevenueNet"]},
+    "cost_of_revenue": {"statement": "income_statement", "concepts_priority": ["CostOfRevenue", "CostOfGoodsAndServicesSold"]},
+    "gross_profit": {"statement": "income_statement", "concepts_priority": ["GrossProfit"]},
+    "operating_income": {"statement": "income_statement", "concepts_priority": ["OperatingIncomeLoss"]},
+    "net_income": {"statement": "income_statement", "concepts_priority": ["NetIncomeLoss", "ProfitLoss"]},
+    "basic_eps": {"statement": "income_statement", "concepts_priority": ["EarningsPerShareBasic"]},
+    "diluted_eps": {"statement": "income_statement", "concepts_priority": ["EarningsPerShareDiluted"]},
+    "cash_and_equivalents": {"statement": "balance_sheet", "concepts_priority": ["CashAndCashEquivalentsAtCarryingValue"]},
+    "current_assets": {"statement": "balance_sheet", "concepts_priority": ["AssetsCurrent"]},
+    "assets": {"statement": "balance_sheet", "concepts_priority": ["Assets"]},
+    "current_liabilities": {"statement": "balance_sheet", "concepts_priority": ["LiabilitiesCurrent"]},
+    "liabilities": {"statement": "balance_sheet", "concepts_priority": ["Liabilities"]},
+    "stockholders_equity": {"statement": "balance_sheet", "concepts_priority": ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]},
+    "inventory": {"statement": "balance_sheet", "concepts_priority": ["InventoryNet"]},
+    "accounts_receivable": {"statement": "balance_sheet", "concepts_priority": ["AccountsReceivableNetCurrent"]},
+    "operating_cash_flow": {"statement": "cash_flow", "concepts_priority": ["NetCashProvidedByUsedInOperatingActivities"]},
+    "investing_cash_flow": {"statement": "cash_flow", "concepts_priority": ["NetCashProvidedByUsedInInvestingActivities"]},
+    "financing_cash_flow": {"statement": "cash_flow", "concepts_priority": ["NetCashProvidedByUsedInFinancingActivities"]},
+    "capital_expenditure": {"statement": "cash_flow", "concepts_priority": ["PaymentsToAcquirePropertyPlantAndEquipment"]},
+    "depreciation_amortization": {"statement": "cash_flow", "concepts_priority": ["DepreciationDepletionAndAmortization"]}
+  },
+  "selection_rules": {
+    "preserve_filing_accession": true,
+    "preserve_original_concept": true,
+    "preserve_unit_and_currency": true,
+    "preserve_period_start_and_end": true,
+    "preserve_fiscal_year_and_period": true,
+    "preserve_filing_date": true,
+    "never_combine_units": true,
+    "never_replace_original_fact": true
+  }
+}
